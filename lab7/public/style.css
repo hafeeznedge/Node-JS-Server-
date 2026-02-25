@@ -1,0 +1,53 @@
+body{
+    font-family: Arial;
+    background: linear-gradient(120deg,#1d4350,#a43931);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:30px;
+    animation: fade 2s ease-in;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    color:black;
+    margin:15px;
+    padding:20px;
+    width:230px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.08);
+}
+
+button{
+    background:#ff9800;
+    border:none;
+    padding:10px 18px;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+input{
+    padding:10px;
+    margin:5px;
+    border-radius:6px;
+    border:none;
+}
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}

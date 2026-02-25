@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury Villa",
+    "price": "₹2.5 Cr",
+    "location": "Bangalore"
+  },
+  {
+    "id": 2,
+    "title": "Modern Apartment",
+    "price": "₹85 Lakh",
+    "location": "Mumbai"
+  },
+  {
+    "id": 3,
+    "title": "Beach House",
+    "price": "₹3.2 Cr",
+    "location": "Goa"
+  },
+  {
+    "id": 4,
+    "title": "Studio Flat",
+    "price": "₹45 Lakh",
+    "location": "Pune"
+  },
+  {
+    "id": 5,
+    "title": "Farmhouse Retreat",
+    "price": "₹1.8 Cr",
+    "location": "Mysore"
+  },
+  {
+    "id": 6,
+    "title": "Penthouse Suite",
+    "price": "₹4.5 Cr",
+    "location": "Delhi"
+  },
+  {
+    "id": 7,
+    "title": "Budget Apartment",
+    "price": "₹32 Lakh",
+    "location": "Hyderabad"
+  },
+  {
+    "id": 8,
+    "title": "Lake View Villa",
+    "price": "₹2.9 Cr",
+    "location": "Udaipur"
+  },
+  {
+    "id": 9,
+    "title": "IT Park Residency",
+    "price": "₹70 Lakh",
+    "location": "Chennai"
+  },
+  {
+    "id": 10,
+    "title": "Duplex Home",
+    "price": "₹1.2 Cr",
+    "location": "Kolkata"
+  },
+  {
+    "id": 11,
+    "title": "Smart City Flat",
+    "price": "₹95 Lakh",
+    "location": "Ahmedabad"
+  },
+  {
+    "id": 12,
+    "title": "Hill Cottage",
+    "price": "₹1.6 Cr",
+    "location": "Ooty"
+  },
+  {
+    "id": 13,
+    "title": "Luxury Smart Home",
+    "price": "₹5.1 Cr",
+    "location": "Gurgaon"
+  },
+  {
+    "id": 14,
+    "title": "Family Residency",
+    "price": "₹88 Lakh",
+    "location": "Nagpur"
+  },
+  {
+    "id": 15,
+    "title": "Garden Villa",
+    "price": "₹2.2 Cr",
+    "location": "Coimbatore"
+  },
+  {
+    "id": 1772034220165,
+    "title": "abc",
+    "price": "500000",
+    "location": "mumbai"
+  }
+]
